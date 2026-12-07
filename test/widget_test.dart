@@ -202,7 +202,7 @@ void main() {
     await tester.pumpAndSettle();
 
     expect(find.text('100% 本地离线'), findsOneWidget);
-    expect(find.textContaining('v1.1.2+2'), findsOneWidget);
+    expect(find.textContaining('v1.1.3+3'), findsOneWidget);
     expect(find.text('宁波猪猪侠'), findsOneWidget);
     expect(
       find.byWidgetPredicate(
@@ -235,7 +235,7 @@ void main() {
     );
     await tester.tap(find.text('复制版本与环境信息'));
     await tester.pump();
-    expect(copiedText, contains('BioClock v1.1.2+2'));
+    expect(copiedText, contains('BioClock v1.1.3+3'));
     expect(find.text('已复制版本信息'), findsOneWidget);
 
     await tester.scrollUntilVisible(

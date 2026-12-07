@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">BioClock adaptive icon gradient background</title>
+  <defs>
+    <linearGradient id="tileBg" gradientUnits="userSpaceOnUse" x1="16" y1="16" x2="240" y2="240">
+      <stop offset="0%" stop-color="#2F989B"/>
+      <stop offset="54%" stop-color="#2B6CB0"/>
+      <stop offset="100%" stop-color="#1B467C"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" fill="url(#tileBg)"/>
+</svg>

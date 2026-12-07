@@ -1,0 +1,17 @@
+<svg fill="#2b6cb0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 256" width="384" height="256" role="img" aria-labelledby="title"><title>BioClock stacked logo</title>
+  <title id="title">BioClock stacked logo (flat)</title>
+  <g id="symbol" transform="translate(122.88 12) scale(0.54)">
+    <path fill="#2b6cb0" fill-rule="evenodd" d="M 120.93 24.93 A 10 10 0 0 1 135.07 24.93 C 160.53 50.39 186.38 78.44 204.13 116.50 A 84 84 0 1 1 51.87 116.50 C 69.62 78.44 95.47 50.39 120.93 24.93 Z M 118.00 82.00 A 10 10 0 0 1 138.00 82.00 L 138.00 143.23 L 174.57 164.34 A 10 10 0 0 1 164.57 181.66 L 123.00 157.66 A 10 10 0 0 1 118.00 149.00 Z"/>
+  </g>
+  <g id="wordmark" transform="translate(32 136) scale(0.5)">
+    <path fill="#2b6cb0" fill-rule="evenodd" d="M 0 68 H 38 A 28 28 0 0 1 50.01 121.29 A 32 32 0 0 1 41 184 H 0 Z M 18.5 84 H 37 A 13.5 13.5 0 0 1 37 111 H 18.5 Z M 18.5 127 H 39 A 20.5 20.5 0 0 1 39 168 H 18.5 Z"/>
+    <rect x="90" y="100" width="18.5" height="84" fill="#2b6cb0"/>
+    <path fill="#2b6cb0" d="M 99.25 65.5 C 106.05 73.5 109.25 78.0 109.25 82.0 A 10 10 0 1 1 89.25 82.0 C 89.25 78.0 92.45 73.5 99.25 65.5 Z"/>
+    <path fill="#2b6cb0" fill-rule="evenodd" d="M 166.5 98 A 43 44 0 1 1 166.5 186 A 43 44 0 1 1 166.5 98 Z M 166.5 114 A 24.5 28 0 1 0 166.5 170 A 24.5 28 0 1 0 166.5 114 Z"/>
+    <path fill="#2b6cb0" d="M 321.37 85.85 A 55 60 0 1 0 321.37 166.15 L 307.62 155.44 A 36.5 44 0 1 1 307.62 96.56 Z"/>
+    <rect x="332.873" y="68" width="18.5" height="116" fill="#2b6cb0"/>
+    <path fill="#2b6cb0" fill-rule="evenodd" d="M 409.373 98 A 43 44 0 1 1 409.373 186 A 43 44 0 1 1 409.373 98 Z M 409.373 114 A 24.5 28 0 1 0 409.373 170 A 24.5 28 0 1 0 409.373 114 Z"/>
+    <path fill="#2b6cb0" d="M 537.01 113.72 A 40 44 0 1 0 537.01 170.28 L 522.84 160.00 A 21.5 28 0 1 1 522.84 124.00 Z"/>
+    <path fill="#2b6cb0" d="M 552.015 68 H 570.515 V 136.0 L 606.515 100 H 629.515 L 592.515 137.0 L 639.515 184 H 616.515 L 580.515 148.0 L 570.515 158.0 V 184 H 552.015 Z"/>
+  </g>
+</svg>

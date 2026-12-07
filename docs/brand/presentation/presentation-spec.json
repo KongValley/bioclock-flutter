@@ -1,0 +1,58 @@
+{
+  "brand": "BioClock",
+  "tagline": "Local-first biologic injection cadence & rotation tracker",
+  "brief": "BioClock is a 100% offline, privacy-first cross-platform Flutter app helping patients track recurring biologic injections, oral co-therapies, injection-site rotation, symptoms, and doctor-ready reports.",
+  "adjectives": [
+    "Calm",
+    "Rhythmic",
+    "Precise",
+    "Private",
+    "Warm"
+  ],
+  "criteria": "Legible at 16 px favicon/notification size, needle-free empathy, flat-colour master parity for print/monochrome, and refined Bio-Teal to Clinical Blue gradient for digital surfaces.",
+  "mockups": [
+    "app-icon",
+    "favicon-tab",
+    "website",
+    "readme",
+    "social",
+    "business-card"
+  ],
+  "nav": [
+    "Features",
+    "Privacy",
+    "GitHub"
+  ],
+  "brand_color": "#2B6CB0",
+  "tile_color": "#2B6CB0",
+  "greyscale": false,
+  "final": true,
+  "deck_title": "Brand Identity & Icon System",
+  "designer": "BioClock Brand Kit (Direction A · Gradient Edition)",
+  "concepts": [
+    {
+      "name": "Sundial Drop",
+      "symbol": "../source/bioclock-symbol-gradient.svg",
+      "lockup": "../source/bioclock-horizontal-gradient.svg",
+      "stacked": "../source/bioclock-stacked-gradient.svg",
+      "avatar": "../source/bioclock-symbol-small-gradient.svg",
+      "symbol_on_tile": "../source/bioclock-symbol-white-reversed.svg",
+      "symbol_on_dark": "../source/bioclock-symbol-dark-ui.svg",
+      "lockup_on_dark": "../source/bioclock-horizontal-dark.svg",
+      "stacked_on_dark": "../source/bioclock-stacked-dark.svg",
+      "idea": "A sculpted organic droplet carved with 12:00 and 4:00 clock hands in negative space — uniting living biologic care (#2D9596) and clinical schedule precision (#2B6CB0 → #1D4D87).",
+      "rationale": [
+        "Bio-Teal (#2D9596) flows diagonally into Clinical Blue (#2B6CB0) and Deep Trust Blue (#1D4D87), honoring existing teal equity while matching lib/ui/theme.dart.",
+        "Single compound path (13 anchors, fill-rule=\"evenodd\") with 20–26 unit internal channels that stay crisp down to 16 px; flat-colour masters preserved for print/mono.",
+        "Irradiation-compensated reversed white cut (-2.5 units outer radius) prevents optical bloating on gradient app tiles and dark screens.",
+        "Custom path-outlined BioClock wordmark with Bio-Teal droplet i-tittle, horizontal stroke thinning, and round overshoot (+2 units)."
+      ]
+    }
+  ],
+  "recommendation": "Sundial Drop (Gradient Edition) pairs luminous depth on app launchers and digital UI with rock-solid flat-colour and monochrome fallbacks across Android, iOS, Windows, Web, and PDF clinical reports.",
+  "next_steps": [
+    "Inspect presentation board slides and guidelines in docs/brand/README.md",
+    "Verify flutter analyze & flutter test across the updated platform assets",
+    "Perform trademark & reverse-image clearance before public app store release"
+  ]
+}

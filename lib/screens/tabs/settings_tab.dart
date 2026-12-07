@@ -63,8 +63,8 @@ class SettingsTab extends StatefulWidget {
 }
 
 class _SettingsTabState extends State<SettingsTab> {
-  String _appVersion = '1.1.2';
-  String _buildNumber = '2';
+  String _appVersion = '1.1.3';
+  String _buildNumber = '3';
   NotificationPermissionStatus? _permission;
   bool _checkingPermission = false;
   bool _busyExport = false;

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 934 256" width="934" height="256" role="img" aria-labelledby="title">
+  <title id="title">BioClock horizontal logo (dark mode gradient)</title>
+  <defs>
+    <linearGradient id="bioGradHD" gradientUnits="userSpaceOnUse" x1="56" y1="36" x2="204" y2="228">
+      <stop offset="0%" stop-color="#5AC8C8"/>
+      <stop offset="52%" stop-color="#6AA9DE"/>
+      <stop offset="100%" stop-color="#3B82C4"/>
+    </linearGradient>
+  </defs>
+  <g id="symbol" transform="translate(18 23) scale(0.82)">
+    <path fill="url(#bioGradHD)" fill-rule="evenodd" d="M 121.14 28.71 A 9.7 9.7 0 0 1 134.86 28.71 C 159.56 53.41 184.64 80.63 201.86 117.56 A 81.5 81.5 0 1 1 54.14 117.56 C 71.36 80.63 96.44 53.41 121.14 28.71 Z M 117.40 82.00 A 10.6 10.6 0 0 1 138.60 82.00 L 138.60 142.88 L 174.87 163.82 A 10.6 10.6 0 0 1 164.27 182.18 L 122.70 158.18 A 10.6 10.6 0 0 1 117.40 149.00 Z"/>
+  </g>
+  <g id="wordmark">
+    <path fill="#F0F4F8" fill-rule="evenodd" d="M 266 68 H 304 A 28 28 0 0 1 316.01 121.29 A 32 32 0 0 1 307 184 H 266 Z M 284.5 84 H 303 A 13.5 13.5 0 0 1 303 111 H 284.5 Z M 284.5 127 H 305 A 20.5 20.5 0 0 1 305 168 H 284.5 Z"/>
+    <rect x="356" y="100" width="18.5" height="84" fill="#F0F4F8"/>
+    <path fill="#5AC8C8" d="M 365.25 65.5 C 372.05 73.5 375.25 78.0 375.25 82.0 A 10 10 0 1 1 355.25 82.0 C 355.25 78.0 358.45 73.5 365.25 65.5 Z"/>
+    <path fill="#F0F4F8" fill-rule="evenodd" d="M 432.5 98 A 43 44 0 1 1 432.5 186 A 43 44 0 1 1 432.5 98 Z M 432.5 114 A 24.5 28 0 1 0 432.5 170 A 24.5 28 0 1 0 432.5 114 Z"/>
+    <path fill="#F0F4F8" d="M 587.37 85.85 A 55 60 0 1 0 587.37 166.15 L 573.62 155.44 A 36.5 44 0 1 1 573.62 96.56 Z"/>
+    <rect x="598.873" y="68" width="18.5" height="116" fill="#F0F4F8"/>
+    <path fill="#F0F4F8" fill-rule="evenodd" d="M 675.373 98 A 43 44 0 1 1 675.373 186 A 43 44 0 1 1 675.373 98 Z M 675.373 114 A 24.5 28 0 1 0 675.373 170 A 24.5 28 0 1 0 675.373 114 Z"/>
+    <path fill="#F0F4F8" d="M 803.01 113.72 A 40 44 0 1 0 803.01 170.28 L 788.84 160.00 A 21.5 28 0 1 1 788.84 124.00 Z"/>
+    <path fill="#F0F4F8" d="M 818.015 68 H 836.515 V 136.0 L 872.515 100 H 895.515 L 858.515 137.0 L 905.515 184 H 882.515 L 846.515 148.0 L 836.515 158.0 V 184 H 818.015 Z"/>
+  </g>
+</svg>
